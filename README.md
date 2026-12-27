@@ -12,6 +12,28 @@ I studied Power Engineering (M.Sc.) at Brandenburg University of Technology Cott
 - Power-to-Gas and the storage of renewable electricity
 - Waste management and sustainable development
 
+## Education
+
+| Dates | Degree |
+|---|---|
+| Oct 2015 – Dec 2019 | M.Sc. Power Engineering, Brandenburg University of Technology Cottbus-Senftenberg, Germany |
+| Nov 2011 – Sep 2015 | B.Sc. Environmental and Resource Management, Brandenburg University of Technology Cottbus-Senftenberg, Germany |
+| Feb 2002 – Jul 2007 | Higher National Diploma, Agricultural Engineering, The Federal Polytechnic, Ado-Ekiti, Nigeria |
+
+## Experience
+
+| Dates | Job |
+|---|---|
+| Apr 2017 – Dec 2019 | Research Assistant (working student), including a practical semester and master's thesis, GICON – Großmann Ingenieur Consult GmbH, Cottbus. Helped operate an experimental biogas plant, measured gas flow and composition, analysed COD, pH, conductivity and FOS/TAC, and planned and supervised a test series on membrane treatment of lean gas. |
+| Oct 2009 – Oct 2011 | Project Engineer, FTZ Concept Development Nigeria Limited, Port Harcourt, Nigeria |
+
+## Skills
+
+- **Energy:** biogas, biological methanation, Power-to-Gas, energy storage, renewable energy
+- **Laboratory and field:** gas analysis, laboratory analysis (COD, FOS/TAC), groundwater sampling
+- **Other:** waste management, project coordination, QGIS
+- **Languages:** English (second language), German (B2), Yoruba (native)
+
 ## Publications
 
 <img src="papers-by-topic.svg" width="640" alt="Ten journal papers by topic: energy systems and engineering 3, waste management 3, land use and sustainable development 4">
